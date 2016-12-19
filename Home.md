@@ -1,7 +1,5 @@
 Welcome to the algorithms2 wiki!
 
-***
-
 ```js
 /**
  * @namespace Arrays.Utils
