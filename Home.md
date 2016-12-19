@@ -2,7 +2,8 @@ Welcome to the algorithms2 wiki!
 
 ***
 
-```/**
+```
+/**
  * @namespace Arrays.Utils
  * @description Set of functions that you can use to access the elements of an
  * array or manipulate it.
@@ -53,4 +54,5 @@ export const copy = old => {
   }
 
   return value;
-};```
+};
+```
